@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+
+# Claude Code local settings
+.claude/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Data files (large; regenerate with phase1 script)
+data/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
